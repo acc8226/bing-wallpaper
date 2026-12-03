@@ -1,12 +1,12 @@
-![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&w=1000)
+![Rooted in history](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&w=1000)
 
-Today: 2026-12-01 | title: Home of the emperors | copyright：Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library) [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)
+Today: 2026-12-03 | title: Rooted in history | copyright：Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures) [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)
 
 ## bing wallpaper(current month)
 
-|  |
-| :----: |
-| ![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
+|  |  |  |
+| :----: | :----: | :----: |
+| ![Rooted in history](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-03 [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)| ![Dawn over Valletta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)| ![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
 
 ## archives
 
