@@ -1,13 +1,13 @@
-![A lasting spot in the wild](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&w=1000)
+![Life along the water's edge](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&w=1000)
 
-Today: 2026-12-04 | title: A lasting spot in the wild | copyright：Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library) [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)
+Today: 2026-12-05 | title: Life along the water's edge | copyright：Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images) [download 4k](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)
 
 ## bing wallpaper(current month)
 
 |  |  |  |
 | :----: | :----: | :----: |
-| ![A lasting spot in the wild](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-04 [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)| ![Rooted in history](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-03 [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)| ![Dawn over Valletta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)|
-| ![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
+| ![Life along the water's edge](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-05 [download 4k](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)| ![A lasting spot in the wild](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-04 [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)| ![Rooted in history](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-03 [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)|
+| ![Dawn over Valletta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)| ![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
 
 ## archives
 
