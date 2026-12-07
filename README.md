@@ -1,13 +1,14 @@
-![Storybook panorama](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&w=1000)
+![A day of infamy](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&w=1000)
 
-Today: 2026-12-06 | title: Storybook panorama | copyright：Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) [download 4k](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)
+Today: 2026-12-07 | title: A day of infamy | copyright：American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock) [download 4k](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)
 
 ## bing wallpaper(current month)
 
 |  |  |  |
 | :----: | :----: | :----: |
-| ![Storybook panorama](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-06 [download 4k](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)| ![Life along the water's edge](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-05 [download 4k](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)| ![A lasting spot in the wild](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-04 [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)|
-| ![Rooted in history](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-03 [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)| ![Dawn over Valletta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)| ![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
+| ![A day of infamy](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-07 [download 4k](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg)| ![Storybook panorama](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-06 [download 4k](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)| ![Life along the water's edge](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-05 [download 4k](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)|
+| ![A lasting spot in the wild](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-04 [download 4k](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)| ![Rooted in history](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-03 [download 4k](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)| ![Dawn over Valletta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)|
+| ![Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4) <br/>2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|
 
 ## archives
 
